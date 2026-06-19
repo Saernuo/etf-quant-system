@@ -1,6 +1,12 @@
 """
 ETF 量化交易系统 - Web 界面主入口
 """
+import sys
+import os
+
+# 将项目根目录添加到 Python 路径（解决 Streamlit Cloud 导入问题）
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 import streamlit as st
 import pandas as pd
 from datetime import datetime, date, timedelta
